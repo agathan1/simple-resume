@@ -1,9 +1,9 @@
 import { useQuery } from "@tanstack/react-query";
 import axios, { AxiosError } from "axios";
 
-type dataProps = {
-  endPoint?: string;
-};
+// type dataProps = {
+//   endPoint?: string;
+// };
 
 const fetchData = async () => {
   const response = await axios.get(`${import.meta.env.VITE_API}/projects`);

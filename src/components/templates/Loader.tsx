@@ -1,5 +1,4 @@
 import { SunIcon } from "@/assets/icons/SunIcon";
-import React from "react";
 
 export default function Loader() {
   return (

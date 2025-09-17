@@ -1,4 +1,4 @@
-import React, { Suspense } from "react";
+import { Suspense } from "react";
 import { Outlet } from "react-router";
 import { InteractiveGridPattern } from "../magicui/interactive-grid-pattern";
 import { cn } from "@/lib/utils";
